@@ -1,2 +1,2 @@
 # BreakOut-Game
-Break Out style with basu full game functionality
+Break Out style game
